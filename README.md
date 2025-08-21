@@ -10,16 +10,14 @@ This project analyzes the Movies 25M dataset, a large collection of movie-relate
 Dataset
 The analysis uses the Movies 25M dataset, which includes several files stored in the 
 
-/user/Panchami HDFS path. The input files are:
+HDFS path. The input files are:
 
 
 ratings.csv: Contains user ratings on a 5-star scale, with fields for userId, movieId, rating, and timestamp.
 
 tags.csv: Contains user-generated tags for movies, with fields for userId, movieId, tag, and timestamp.
 
-movies.csv: Contains movie details, including movieId, title, and genres. Genres are separated by pipe characters (
-
-|).
+movies.csv: Contains movie details, including movieId, title, and genres. Genres are separated by pipe characters (|).
 
 genome-scores.csv: Contains movie-tag relevance data with fields for movieId, tagId, and relevance.
 

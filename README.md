@@ -1,4 +1,6 @@
 Movie Data Analysis with Hadoop MapReduce and Apache Pig
+
+
 This project analyzes the Movies 25M dataset, a large collection of movie-related data including ratings, genres, and user tags, to derive insights into movie popularity, user behavior, and content associations. The analysis was performed using Hadoop MapReduce for parallel processing and Apache Pig for high-level scripting.
 
 
